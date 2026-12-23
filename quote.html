@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-US" class="on-white">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request a cake quote | The Baking Co.</title>
+<meta name="description" content="Ask The Baking Co. in Montgomery, NJ for a price on a custom cake, cupcakes, cake pops or cookies.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Request a cake quote | The Baking Co.">
+<meta property="og:description" content="Ask The Baking Co. in Montgomery, NJ for a price on a custom cake, cupcakes, cake pops or cookies.">
+<meta property="og:image" content="https://sarvamsheth.github.io/the-baking-co/img/cake-wedding-roses.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="styles.css?v=61">
+<script src="site.js?v=61" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head"><div class="in">
+<a class="logo" href="index.html"><img src="img/wordmark.png" width="430" height="262" alt="The Baking Co. home"></a>
+<nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="index.html#make">Treats</a><a href="index.html#flavors">Flavors</a><a href="index.html#order">How to order</a><a href="index.html#questions">Questions</a></nav>
+<a class="btn" href="quote.html">Request a quote</a>
+<button class="burger" aria-expanded="false">Menu</button>
+</div></header>
+<main id="main">
+<section class="q"><div class="q__form"><h1>Request a quote</h1><p>Name, email, date and treat are required. The more you add about the theme, the closer the price.</p>
+<form novalidate>
+<div class="f"><label for="name">Your name</label><input id=name name=name autocomplete=name required aria-describedby=e-name><span class=err id=e-name role=alert></span></div>
+<div class="f"><label for="email">Email</label><input id=email name=email type=email autocomplete=email required aria-describedby=e-email><span class=err id=e-email role=alert></span></div>
+<div class="f"><label for="date">Event date</label><input id=date name=date type=date required aria-describedby=e-date><span class=err id=e-date role=alert></span></div>
+<div class="f"><label for="treat">What should we make?</label><select id=treat name=treat required aria-describedby=e-treat><option value="">Choose a treat</option><option value="Cake">Cake</option><option value="Cupcakes">Cupcakes</option><option value="Cake and cupcakes">Cake and cupcakes</option><option value="Cake pops">Cake pops</option><option value="Cookies">Cookies</option><option value="Dessert table">Dessert table</option></select><span class=err id=e-treat role=alert></span></div>
+<div class="f"><label for="guests">Number of guests</label><input id=guests name=guests type=number min=1 inputmode=numeric></div>
+<div class="f"><label for="occasion">Occasion</label><select id=occasion name=occasion><option value="">Choose an occasion</option><option value="Birthday">Birthday</option><option value="Kids party">Kids party</option><option value="Wedding">Wedding</option><option value="Anniversary">Anniversary</option><option value="Graduation">Graduation</option><option value="Baby or bridal shower">Baby or bridal shower</option><option value="Team or company event">Team or company event</option><option value="Something else">Something else</option></select></div>
+<div class="f full"><label for="theme">Theme and design</label><textarea id=theme name=theme></textarea></div>
+<div class="f"><label for="flavors">Flavors</label><input id=flavors name=flavors></div>
+<div class="f"><label for="allergies">Allergies</label><input id=allergies name=allergies></div>
+<fieldset class="f full"><legend>Pickup or delivery</legend><div class="radios"><label><input type="radio" name="get" value="Pickup" checked>Pickup in Montgomery</label><label><input type="radio" name="get" value="Delivery">Delivery</label></div></fieldset>
+<div class="f full"><button class="btn">Write my request email</button><p>This opens your email app with the details filled in. You can attach inspiration photos before you send it.</p></div>
+<p class="done" role="status"></p>
+</form></div>
+<div class="q__side"><img src="img/cake-vineyard.jpg" srcset="img/s/cake-vineyard.jpg 573w, img/cake-vineyard.jpg 1056w" sizes="(max-width:760px) 100vw, 50vw" width="1056" height="1400" alt="Wine barrel cake with a Tuscan villa on top"></div></section>
+</main>
+<footer class="foot"><div class="in">
+<img src="img/logo.png" width="430" height="462" alt="The Baking Co." loading="lazy">
+<address>Montgomery, New Jersey 08502<br><a class="link" href="mailto:nipa@thebakingco.com">nipa@thebakingco.com</a></address>
+<ul><li><a href="gallery.html">Gallery</a></li><li><a href="quote.html">Request a quote</a></li><li><a href="https://www.instagram.com/thebakingco.usa">Instagram</a></li><li><a href="https://www.facebook.com/thebakingco.usa">Facebook</a></li></ul>
+<small>© 2026 The Baking Co.</small>
+</div></footer>
+</body>
+</html>
